@@ -1425,3 +1425,73 @@
 }
 .rm-cap-panel strong { color: #f4dfab; font-size: 16.5px; }
 .rm-cap-panel p { margin: 6px 0 0; opacity: .95; }
+
+/* ===== Site griffin crest: hero + side menu (permanent brand element) ===== */
+.home-griffin {
+  width: min(480px, 84%); height: auto; display: block; margin: 0 auto 10px;
+  filter: drop-shadow(0 16px 26px rgba(0,0,0,.65)) drop-shadow(0 0 18px rgba(212,176,106,.35));
+}
+.hero.hero-upgraded { outline: 1px solid rgba(212,176,106,.5); outline-offset: -12px; }
+.hg-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.hg-chips span {
+  font-size: 12.5px; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid rgba(244,223,171,.5); background: rgba(8,20,40,.55);
+  color: #f6ecc9; backdrop-filter: blur(4px);
+}
+.ach-hero-rule {
+  display: flex; align-items: center; gap: 12px; width: min(520px, 80%);
+  margin: 4px auto; color: #d4b06a; position: relative; z-index: 1;
+}
+.ach-hero-rule::before, .ach-hero-rule::after {
+  content: ""; flex: 1; height: 2px;
+  background: linear-gradient(90deg, transparent, #d4b06a, transparent);
+}
+.ach-hero-rule span { font-size: 16px; letter-spacing: .35em; }
+
+/* ---- Side menu drawer with griffin capital ---- */
+.menu-back {
+  position: fixed; inset: 0; z-index: 80;
+  background: rgba(3,6,14,.62); backdrop-filter: blur(6px);
+}
+.side-menu {
+  position: fixed; top: 0; right: 0; height: 100dvh; width: min(372px, 90vw);
+  overflow-y: auto; padding: 18px 18px 22px;
+  background: linear-gradient(180deg, #0d2447 0%, #081830 55%, #06101f 100%);
+  border-inline-start: 2px double rgba(212,176,106,.75);
+  box-shadow: -24px 0 60px rgba(0,0,0,.55);
+  animation: sideIn .35s cubic-bezier(.22,1,.36,1);
+}
+@keyframes sideIn { from { transform: translateX(44px); opacity: 0; } to { transform: none; opacity: 1; } }
+.side-menu-cap {
+  position: relative; border-radius: 14px; padding: 16px 12px 10px; margin-bottom: 14px;
+  border: 1px solid rgba(212,176,106,.45);
+  background:
+    radial-gradient(320px 160px at 50% 0%, rgba(244,223,171,.22), transparent 70%),
+    linear-gradient(180deg, rgba(22,58,112,.65), rgba(8,20,40,.35));
+}
+.side-menu-cap img {
+  width: 100%; height: auto; display: block;
+  filter: drop-shadow(0 12px 20px rgba(0,0,0,.6)) drop-shadow(0 0 14px rgba(212,176,106,.35));
+}
+.side-menu-close {
+  position: absolute; top: 8px; inset-inline-end: 8px;
+  width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  color: #f8e7bb; font-size: 14px;
+  border: 1px solid rgba(244,223,171,.6);
+  background: radial-gradient(circle at 35% 28%, rgba(244,223,171,.3), rgba(10,24,48,.8) 70%);
+}
+.side-menu-list { display: grid; gap: 6px; }
+.side-menu-list button {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  width: 100%; padding: 12px 14px; border-radius: 12px; cursor: pointer;
+  border: 1px solid transparent; background: transparent; color: #f1e6c8;
+  font-size: 15.5px; text-align: right; transition: all .18s ease;
+}
+.side-menu-list button:hover { background: rgba(244,223,171,.1); border-color: rgba(212,176,106,.35); }
+.side-menu-list button.is-active {
+  background: linear-gradient(90deg, rgba(140,106,47,.78), rgba(22,58,112,.6));
+  border-color: rgba(244,223,171,.6); box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.side-menu-list b { color: #d4b06a; font-size: 17px; }
+.side-menu-foot { margin-top: 16px; font-size: 12.5px; opacity: .75; text-align: center; }
+@media (max-width: 640px) { .home-griffin { width: 92%; } }

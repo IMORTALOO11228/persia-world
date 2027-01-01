@@ -6,7 +6,6 @@ type ZoomHandler = (payload: {
   caption?: string;
 }) => void;
 
-const CAP = "./images/dynasties/griffin-capital.webp";
 
 const RULERS = [
   {
@@ -138,11 +137,9 @@ export function AchaemenidShowcase({ onZoom }: { onZoom?: ZoomHandler }) {
     <div className="ach-showcase" dir="rtl">
       {/* سربرگ طلایی با سرستون شیردال */}
       <div className="ach-hero">
-        <img
-          className="ach-hero-cap"
-          src={CAP}
-          alt="سرستون دو شیردال تخت‌جمشید — پروتوم هخامنشی"
-        />
+        <div className="ach-hero-rule" aria-hidden="true">
+          <span>✦ ✦ ✦</span>
+        </div>
         <div className="ach-hero-mid">
           <div className="ach-hero-kicker">✦ تاریخچه و شرح دوره ✦</div>
           <h3 className="ach-hero-title">شاهنشاهی هخامنشی</h3>
